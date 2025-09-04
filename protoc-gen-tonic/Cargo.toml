@@ -8,6 +8,7 @@ homepage = "https://github.com/neoeinstein/protoc-gen-prost"
 documentation = "https://docs.rs/protoc-gen-tonic"
 license = "Apache-2.0"
 edition = "2021"
+rust-version.workspace = true
 readme = "README.md"
 keywords = ["protobuf", "serialization", "prost", "grpc", "tonic"]
 categories = ["encoding"]
@@ -24,6 +25,5 @@ prost-types.workspace = true
 prost.workspace = true
 protoc-gen-prost = { version = "0.4.0", path = "../protoc-gen-prost" }
 quote = "1.0"
-regex.workspace = true
 syn = { version = "2.0.22", features = ["parsing", "full"] }
 tonic-build.workspace = true

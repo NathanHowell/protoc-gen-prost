@@ -4,6 +4,12 @@ This changelog is based on the format from [Keep a Changelog](https://keepachang
 
 ## [Unreleased]
 
+### BREAKING CHANGES
+
+- Updated code generation for latest tonic (0.14); bumped `tonic-build` to 0.14.0 and updated example/template crates to `tonic = "0.14"`.
+- Upgraded Prost to 0.14.1 across the workspace (`prost`, `prost-build`, `prost-types`).
+- Updated `pbjson-build` to 0.8.0 and example/template crates to `pbjson* = "0.8"` to match Prost 0.14.
+
 ## [2024-08-22]
 
 - `protoc-gen-prost` 0.4.0
